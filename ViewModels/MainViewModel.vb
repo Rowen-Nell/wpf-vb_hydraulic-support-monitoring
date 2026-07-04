@@ -557,11 +557,10 @@ Public Class MainViewModel
     End Sub
 
     Private Sub CheckAlarms()
-        ' 【Bug修复】：修正了原代码中两个判断条件完全一样的逻辑错误
-        If CurrentPressure1 > 350.0 Then
-            AddAlarm("紧急", $"压力过高 (超350阈值): {CurrentPressure1} MPa")
-        ElseIf CurrentPressure1 > 300.0 Then
-            AddAlarm("警告", $"压力偏高 (超300阈值): {CurrentPressure1} MPa")
+        If CurrentPressure1 >= 35.0 Then
+            AddAlarm("紧急", $"压力过高 (超35 MPa阈值): {CurrentPressure1} MPa")
+        ElseIf CurrentPressure1 >= 30.0 Then
+            AddAlarm("警告", $"压力偏高 (超30 MPa阈值): {CurrentPressure1} MPa")
         End If
     End Sub
 

@@ -146,7 +146,7 @@
 						<StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,20,0,0">
 							<TextBlock Text="{Binding CurrentAngle, StringFormat='{}{0:F1}'}" FontSize="40" FontWeight="SemiBold" HorizontalAlignment="Center"/>
 							<TextBlock Text="°" FontSize="12" HorizontalAlignment="Center" Foreground="Gray"/>
-							<lvc:Gauge Value="{Binding CurrentAngle}" From="0" To="1800" Height="80" Width="140" Margin="0,12,0,0" GaugeActiveFill="DeepSkyBlue" GaugeBackground="#E5E5E5" LabelsVisibility="Collapsed"/>
+							<lvc:Gauge Value="{Binding CurrentAngle}" From="-15" To="15" Height="80" Width="140" Margin="0,12,0,0" GaugeActiveFill="DeepSkyBlue" GaugeBackground="#E5E5E5" LabelsVisibility="Collapsed"/>
 						</StackPanel>
 					</Grid>
 				</Border>
@@ -172,8 +172,8 @@
 								</lvc:Axis>
 							</lvc:CartesianChart.AxisX>
 							<lvc:CartesianChart.AxisY>
-								<lvc:Axis Title="角度 (°)" Foreground="#32CD32" LabelFormatter="{Binding YAxisFormatter}" MinValue="0" MaxValue="1800" FontSize="12"/>
-								<lvc:Axis Title="压力 (MPa)" Foreground="Gray" Position="RightTop" LabelFormatter="{Binding YAxisFormatter}" MinValue="0" MaxValue="500" FontSize="12"/>
+								<lvc:Axis Title="角度 (°)" Foreground="#32CD32" LabelFormatter="{Binding YAxisFormatter}" MinValue="-15" MaxValue="15" FontSize="12"/>
+								<lvc:Axis Title="压力 (MPa)" Foreground="Gray" Position="RightTop" LabelFormatter="{Binding YAxisFormatter}" MinValue="0" MaxValue="45" FontSize="12"/>
 							</lvc:CartesianChart.AxisY>
 						</lvc:CartesianChart>
 					</Grid>

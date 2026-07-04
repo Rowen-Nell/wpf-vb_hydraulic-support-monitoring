@@ -118,7 +118,7 @@ Public Class ModbusService
             ' 【数据还原解析】：
             ' 单片机/PLC 通常无法直接传输浮点数 (小数)。
             ' 这里的协议约定是：下位机把压力值放大了 100 倍变成整数传输，所以上位机拿到后必须除以 100.0 还原物理量。
-            Dim angle As Double = registers(0)
+            Dim angle As Double = CDbl(registers(0)) - 15.0
             Dim p1 As Double = registers(1) / 100.0
             Dim p2 As Double = registers(2) / 100.0
 
