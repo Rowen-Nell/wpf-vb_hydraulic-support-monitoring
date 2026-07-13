@@ -1,6 +1,13 @@
 # WPF 液压支架多节点监控系统
 
-![License](https://img.shields.io/badge/License-GPL%203.0-blue.svg?style=flat-square)
+<p align="center">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-orange?style=flat-square" alt="AGPL-3.0 License"></a>
+  <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/.NET-10.0-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10">
+  <img src="https://img.shields.io/badge/UI-WPF-512BD4?style=flat-square" alt="WPF">
+  <img src="https://img.shields.io/badge/language-Visual_Basic-512BD4?style=flat-square&logo=visualbasic&logoColor=white" alt="Visual Basic">
+  <img src="https://img.shields.io/badge/protocol-Modbus_RTU-005A9C?style=flat-square" alt="Modbus RTU">
+</p>
 
 本项目是一个基于 WPF (VB.NET) 开发的工业设备监控上位机软件。系统以液压支架为核心监控对象，实现了基于 Modbus RTU 协议的多节点通信、本地 SQLite 时序数据存储以及多通道实时波形渲染。
 
